@@ -1,3 +1,5 @@
+package app.pedido;
+
 import java.util.ArrayList;
 
 public class Pedido {

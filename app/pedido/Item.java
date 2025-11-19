@@ -1,3 +1,5 @@
+package app.pedido;
+
 public class Item {
     
     private Integer quantidade;
@@ -12,5 +14,12 @@ public class Item {
     }
     public void setQuantidade(Integer quantidade) {
         this.quantidade = quantidade;
+    }
+
+    public Produto getProduto() {
+        return produto;
+    }
+    public void setProduto(Produto produto) {
+        this.produto = produto;
     }
 }

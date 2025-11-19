@@ -1,3 +1,5 @@
+package app.pedido;
+
 public class Cliente {
     
     private Long id;
